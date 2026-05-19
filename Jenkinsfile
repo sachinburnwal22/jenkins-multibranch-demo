@@ -5,7 +5,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                echo 'Building App...'
+                echo 'This is development branch pipeline...'
             }
         }
 
